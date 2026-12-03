@@ -196,6 +196,18 @@ No real money, no real odds, no real house: the only thing you can lose here is 
 
 ---
 
+## More by Grzegorz Sierocki
+
+Find all my work at [sierock.com](https://sierock.com/).
+
+- [Equivaleat](https://equivaleat.sierock.com/): find food swaps that fit your allergies and diet
+- [Local Transcriber](https://transcript.sierock.com/): record meetings and transcribe them on your own device
+- [Claude mode for PM](https://github.com/GrzeskoByte/claude-for-PM): plan sprints and delegate work to agents in Claude Code
+- [Claude Work Visualized](https://github.com/GrzeskoByte/claude-work-visualized): a live, animated map of the files Claude works on
+- [OmaGrid](https://github.com/GrzeskoByte/OmaGrid): keyboard-only mouse control for Omarchy (Hyprland)
+
+---
+
 ## License
 
 [MIT](LICENSE) © 2026 Grzegorz Sierocki
